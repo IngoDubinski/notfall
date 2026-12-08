@@ -5,7 +5,7 @@ Krisenvorsorge und Erste Hilfe zuerst. Inhalte kurz, knapp, praktisch und mögli
 
 ## Offline / Online
 - Lokale Inhalte, Checklisten, Notizen und Vorratsdaten bleiben im Browser auf dem Gerät.
-- Vorräte werden chargenweise mit Menge, Einheit, Lagerort und MHD oder Verbrauchsdatum erfasst.
+- Vorräte werden chargenweise mit Menge, Einheit, Lagerort und MHD oder Verbrauchsdatum erfasst; optionale Mindestbestände erzeugen eine Einkaufsliste.
 - Optionale Browser-Erinnerungen prüfen fällige Daten beim Öffnen der App; zuverlässige Hintergrund-Erinnerungen folgen in der nativen Android-App.
 - Online: amtliche Warnübersicht des Bundes (NINA/MoWaS), DWD, Open-Meteo, Hochwasserportal und OpenStreetMap.
 - Kartenkacheln werden nicht dauerhaft gespeichert. Die Karte wird nur online aufgerufen.
@@ -22,4 +22,4 @@ Krisenvorsorge und Erste Hilfe zuerst. Inhalte kurz, knapp, praktisch und mögli
 Settings → Pages → Deploy from a branch → main / (root) → Save.
 
 ## Entwicklungsstand
-Web-Prototyp v0.3. Keine echten personenbezogenen Daten eingeben: localStorage ist unverschlüsselt. Passwort/Biometrie, verschlüsselte Ablage, Supabase-Backup und zuverlässige native Hintergrund-Benachrichtigungen sind noch nicht umgesetzt.
+Web-Prototyp v0.4. Keine echten personenbezogenen Daten eingeben: localStorage ist unverschlüsselt. Passwort/Biometrie, verschlüsselte Ablage, Supabase-Backup und zuverlässige native Hintergrund-Benachrichtigungen sind noch nicht umgesetzt.
