@@ -11,7 +11,10 @@ Krisenvorsorge und Erste Hilfe zuerst. Inhalte kurz, knapp, praktisch und mögli
 - Vorräte werden chargenweise mit Menge, Einheit, Lagerort und MHD oder Verbrauchsdatum erfasst; optionale Mindestbestände erzeugen eine Einkaufsliste.
 - Optionale Browser-Erinnerungen prüfen fällige Daten beim Öffnen der App; zuverlässige Hintergrund-Erinnerungen folgen in der nativen Android-App.
 - Online: amtliche Warnübersicht des Bundes (NINA/MoWaS), DWD, Open-Meteo, Hochwasserportal und OpenStreetMap.
-- Kartenkacheln werden nicht dauerhaft gespeichert. Die Karte wird nur online aufgerufen.
+- Neue Wissensbibliothek mit Suche und Themenfiltern; Artikel werden mit Quellenlink angezeigt.
+- Versorgungssuche: AEDs und ausdrücklich als Trinkwasser gekennzeichnete Stellen über OpenStreetMap/Overpass, zunächst im Umkreis von Dresden oder am freiwillig freigegebenen Gerätestandort.
+- Zuletzt geladene Standortdaten werden lokal für eine Offline-Listenansicht gespeichert; Aktualitätsdatum und OSM-Hinweis werden angezeigt. Ein Karteneintrag garantiert keine Zugänglichkeit, Trinkwasserqualität oder Funktionsfähigkeit.
+- Kartendarstellung und Kartenkacheln werden nur online geladen und nicht von der App gespeichert.
 - Open Food Facts / Barcode-Produktdaten sind nicht Bestandteil des Projekts.
 
 ## Quellen & Sicherheit
@@ -26,4 +29,4 @@ Krisenvorsorge und Erste Hilfe zuerst. Inhalte kurz, knapp, praktisch und mögli
 Settings → Pages → Deploy from a branch → main / (root) → Save.
 
 ## Entwicklungsstand
-Web-Prototyp v0.5. Keine echten personenbezogenen Daten eingeben: localStorage ist unverschlüsselt. Passwort/Biometrie, verschlüsselte Ablage, Supabase-Backup und zuverlässige native Hintergrund-Benachrichtigungen sind noch nicht umgesetzt.
+Web-Prototyp v0.6. Keine echten personenbezogenen Daten eingeben: localStorage ist unverschlüsselt. Passwort/Biometrie, verschlüsselte Ablage, Supabase-Backup und zuverlässige native Hintergrund-Benachrichtigungen sind noch nicht umgesetzt.
