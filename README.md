@@ -5,6 +5,9 @@ Krisenvorsorge und Erste Hilfe zuerst. Inhalte kurz, knapp, praktisch und mögli
 
 ## Offline / Online
 - Lokale Inhalte, Checklisten, Notizen und Vorratsdaten bleiben im Browser auf dem Gerät.
+- Optionaler Cloud-Abgleich im bestehenden Supabase-Projekt „Routine“: E-Mail-/Passwort-Anmeldung, einmalige Auswahl der Datenrichtung und anschließend automatische Synchronisierung nach Änderungen bzw. bei Wiederverbindung.
+- Synchronisiert wird der persönliche App-Datenstand über `public.notfall_sync`; Row Level Security beschränkt Lese- und Schreibzugriff auf den angemeldeten Benutzer.
+- Cloud-Synchronisierung ist derzeit ein Web-Prototyp: keine Ende-zu-Ende-Verschlüsselung. Keine besonders sensiblen Daten eintragen, bevor ein geeignetes Verschlüsselungskonzept ergänzt und geprüft wurde.
 - Wissensdatenbank erweitert: Erste Hilfe, Vergiftungsverdacht, Schlaganfall, Unterkühlung, Trinkwasser, Hygiene, Heizungsausfall und Informationsversorgung.
 - Familien-Notfallplan mit Kontakten, Treffpunkten und Aufgaben.
 - Lokaler JSON-Export und -Import für die Datensicherung (unverschlüsselt).
@@ -29,4 +32,4 @@ Krisenvorsorge und Erste Hilfe zuerst. Inhalte kurz, knapp, praktisch und mögli
 Settings → Pages → Deploy from a branch → main / (root) → Save.
 
 ## Entwicklungsstand
-Web-Prototyp v0.6. Keine echten personenbezogenen Daten eingeben: localStorage ist unverschlüsselt. Passwort/Biometrie, verschlüsselte Ablage, Supabase-Backup und zuverlässige native Hintergrund-Benachrichtigungen sind noch nicht umgesetzt.
+Web-Prototyp v0.7. Lokale Browserdaten und JSON-Backups sind unverschlüsselt. Der Cloud-Abgleich ist optional und nutzt Supabase Auth sowie RLS, bietet aber keine Ende-zu-Ende-Verschlüsselung. Passwort-/Biometrieschutz für lokale Inhalte, verschlüsselte Ablage und zuverlässige native Hintergrund-Benachrichtigungen sind noch nicht umgesetzt. Android-Anbindung ist noch nicht umgesetzt.
